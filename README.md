@@ -1,4 +1,4 @@
-# PROJETO-SISTEMA-DE-TAREFAS# Sistema de Gerenciamento de Tarefas Escolares
+# SISTEMA DE GERENCIAMENTO DE TAREFAS ESCOLARES 
 
 ## Descrição
 
